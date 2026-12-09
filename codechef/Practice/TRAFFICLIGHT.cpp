@@ -2,7 +2,13 @@
 // Platform: codechef
 // Language: C++​
 // Verdict: Accepted
-// URL: https://www.codechef.com/START268D/problems/TRAFFICLIGHT
-// Solved on: 2026-12-09T14:52:04.939Z
+// URL: https://www.codechef.com/START268D/problems/TRAFFICLIGHT?tab=statement
+// Solved on: 2026-12-09T14:54:27.784Z
 
-5 3 5
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+
+}
