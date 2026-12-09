@@ -1,0 +1,8 @@
+// Problem: TRAFFICLIGHT
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/START268D/problems/TRAFFICLIGHT?tab=statement
+// Solved on: 2026-12-09T14:59:33.797Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
