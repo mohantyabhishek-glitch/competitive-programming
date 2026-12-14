@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/
-// Solved on: 2026-12-12T16:20:44.116Z
+// Solved on: 2026-12-14T09:00:22.852Z
 
 class Solution {
 public:
