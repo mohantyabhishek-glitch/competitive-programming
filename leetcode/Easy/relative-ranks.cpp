@@ -4,33 +4,33 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/relative-ranks/
-// Solved on: 2026-12-14T10:17:40.218Z
+// Solved on: 2026-12-14T16:01:33.205Z
 
 class Solution {
 public:
     vector<string> findRelativeRanks(vector<int>& score) {
-        int n = static_cast<int>(score.size());
-        priority_queue<pair<int,int>> pq;
-        for(int i = 0; i < n; i++){
-            pq.push({score[i], i});
-        }
-        vector<string> answer(n);
-        int rank = 1;
-        while(!pq.empty()){
-            int idx = pq.top().second;
-            pq.pop();
+        int n = score.size();
+         priority_queue<pair<int,int>> abhi;
+         for(int i = 0; i < n; i++){
+            abhi.push({score[i],i});
+         };
+         vector<string> shek(n);
+         int rank = 1;
 
+         while(!abhi.empty()){
+            int idx = abhi.top().second;
+            abhi.pop();
             if(rank == 1){
-                answer[idx] = "Gold Medal";
+                shek[idx] = "Gold Medal";
             } else if(rank == 2){
-                answer[idx] = "Silver Medal";
+                shek[idx] = "Silver Medal";
             } else if(rank == 3){
-                answer[idx] = "Bronze Medal";
+                shek[idx] = "Bronze Medal";
             } else{
-                answer[idx] = to_string(rank);
+                shek[idx] = to_string(rank);
             }
             ++rank;
-        }
-        return answer;
+         }
+         return shek;
     }
 };
