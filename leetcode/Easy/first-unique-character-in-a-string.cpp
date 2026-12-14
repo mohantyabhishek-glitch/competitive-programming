@@ -4,18 +4,18 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/first-unique-character-in-a-string/
-// Solved on: 2026-12-14T09:16:50.555Z
+// Solved on: 2026-12-14T17:29:07.737Z
 
 class Solution {
 public:
     int firstUniqChar(string s) {
         int n = s.size();
-        unordered_map<char, int> freq;
+        unordered_map<char,int> abhi;
         for(auto ch: s){
-            freq[ch]++;
+            abhi[ch]++;
         }
         for(int i = 0; i < n; i++){
-            if(freq[s[i]] == 1){
+            if(abhi[s[i]] == 1){
                 return i;
             }
         }
