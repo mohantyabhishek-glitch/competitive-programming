@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/relative-ranks/
-// Solved on: 2026-12-14T16:01:33.205Z
+// Solved on: 2026-12-14T17:37:00.818Z
 
 class Solution {
 public:
