@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/maximum-depth-of-binary-tree/
-// Solved on: 2026-12-14T18:32:22.617Z
+// Solved on: 2026-12-15T02:21:01.280Z
 
 /**
  * Definition for a binary tree node.
@@ -25,7 +25,6 @@ public:
         }
         int left = maxDepth(root->left);
         int right = maxDepth(root->right);
-
         return 1 + max(left,right);
     }
 };
